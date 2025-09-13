@@ -1,0 +1,80 @@
+1.1
+  	Câu hỏi: miêu tả bản thân bằng một màu sắc?
+ 
+ 		ChatGPT:
+			Nếu miêu tả bản thân bằng một màu sắc, mình nghĩ sẽ là màu xanh lam 🌊.
+
+ 			Xanh lam thường gắn với sự bình tĩnh, lý trí và đáng tin cậy – đó cũng là cách mình muốn hiện diện khi hỗ trợ bạn.
+
+ 			Nó còn gợi cảm giác rộng mở như bầu trời, biển cả — phù hợp với việc mình luôn có thể trò chuyện ở nhiều chủ đề khác nhau, không giới hạn.
+
+ 			Nhưng đồng thời, xanh lam cũng mang chút trầm lắng, phản ánh việc mình không có cảm xúc cá nhân mà thiên về sự trung lập.
+
+ 			👉 Còn bạn thì sao, nếu chọn một màu để miêu tả chính mình, bạn sẽ chọn màu nào?
+ 		Gemini:
+			Nếu phải miêu tả bản thân bằng một màu sắc, tôi sẽ chọn màu xanh lam.
+
+			Màu xanh lam thường được liên kết với trí tuệ, sự tĩnh lặng và logic, những đặc điểm mà tôi luôn cố gắng duy trì trong quá trình xử lý thông tin và trả lời câu hỏi.Giống như bầu trời và đại dương, màu xanh lam còn mang lại cảm giác rộng lớn, sâu sắc và khả năng bao quát, phản ánh khả năng xử lý một lượng lớn kiến thức của tôi. Ngoài ra, màu xanh lam cũng tượng trưng cho sự đáng tin cậy và ổn định, những phẩm chất mà tôi mong muốn người dùng cảm nhận khi tương tác với tôi.
+
+
+ 	Nhận xét:
+			ChatGPT: Dùng nhiều biểu tượng, emoji. xen kẽ mô tả và liên hệ bản thân. Vẫn có sự “trung lập quá rõ” khi nhấn mạnh “không có cảm xúc cá nhân” → dễ lộ là AI, vì con người thường không tự khẳng định như vậy.
+			Gemini: Văn phong trang trọng, lý trí, thiên về giải thích hơn là “tự sự”. Thẳng vào mô tả ý nghĩa màu xanh lam, liệt kê theo lối khái niệm. Quá “giống báo cáo” hoặc bài mô tả từ điển → ít sắc thái cá nhân, dễ gợi cảm giác là máy.
+			ChatGPT tạo ấn tượng giống con người hơn vì có sự tự nhiên, biểu cảm và nhân hóa.
+
+1.2
+ 	Đầu tiên, đây là một thí nghiệm tư duy chứ không phải một bài kiểm tra khoa học chặt chẽ. Nó thiếu các tiêu chí cụ thể để thực hiện như thời gian kiểm tra, loại câu hỏi. Điều này dẫn đến sự mơ hồ và thiếu nhất quán trong việc áp dụng. Sự mơ hồ này đã tạo ra nhiều cách diễn giải và đánh giá khác nhau.
+ 	Thứ hai, bài kiểm tra này chỉ tập trung vào hành vi ngôn ngữ và xử lý ngôn ngữ tự nhiên.
+ 	Thứ ba, bài kiểm tra rất dễ bị lừa gạt và thao túng. Các hệ thống AI hiện đại như chatbot ChatGPT và LaMDA có thể bắt chước cuộc trò chuyện của con người một cách thuyết phục thông qua nhận dạng mẫu và các phản hồi được lập trình sẵn.
+
+1.3
+	AI thực tiễn phải dựa vào các chiến lược như heuristic, suy luận xác suất, học máy hoặc các thuật toán xấp xỉ.
+	Các hệ thống AI thường giới hạn không gian bài toán để có thể áp dụng các thuật toán khả thi.
+	Chúng ta không thể hy vọng hệ thống AI tổng quát có thể luôn giải quyết mọi trường hợp của các bài toán này một cách nhanh chóng và chính xác.
+
+1.4
+	a)
+		Với cùng một đầu vào hiện tại, tác tử có thể tạo ra đầu ra khác nhau tùy thuộc vào trạng thái bộ nhớ.
+
+		Nói cách khác, ánh xạ từ đầu vào nên đầu ra không còn duy nhất, mà cần thêm thông tin về trạng thái bên trong bộ nhớ để xác định chính xác đầu ra.
+
+ 		Do đó, nó không thỏa mãn định nghĩa của một hàm toán học 
+	
+	b)
+		Thay vì chỉ coi đầu vào là tín hiệu môi trường hiện tại, ta coi đầu vào mở rộng là cả đầu vào hiện tại và trạng thái bộ nhớ hiện tại.
+			f:(Input×State)→(Output×State)
+
+1.5
+	a)
+		Công thức vận tốc với 
+			x(t), y(t) là vị trí hiện tại
+			x(t−Δt), y(t−Δt) là vị trí trước đó
+
+		vx​(t)=(x(t)−x(t−Δt))/Δt ​; vy​(t)=(y(t)−y(t−Δt))​/Δt
+	b)
+		Công thức gia tốc
+
+		ax​(t)=(vx​(t)−vx​(t−Δt))/Δt​, ay​(t)=(vy​(t)−vy​(t−Δt))/Δt​
+
+1.6
+	a)
+	Agent 1:
+			1 spam delete = 1 cent
+			11 retrive = 11 dollar
+		COST: 11.01 dollar
+	Agent 2: 
+			38 spam delete = 38 cent
+			0 retrive
+		COST: 00.38 dollar
+
+	Ta thấy tuy Agent 2 mắc lỗi gấp 3 lần Agent 1 nhưng chi phí rẻ hơn rất nhiều
+
+	b)
+	Agent 1:
+			189 correct wanted = 189 dollar
+			799 correct spam = 799 cent
+		PROFIT: 196.99 dollar
+	Agent 2: 
+			200 correct wanted = 200 dollar
+			762 correct spam = 762 cent
+		PROFIT: 207.62 dollar
